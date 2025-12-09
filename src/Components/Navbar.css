@@ -1,0 +1,23 @@
+nav{
+    display:flex;
+    justify-content: center;
+
+}
+
+nav a{
+    margin: o 10 px;
+    padding: 5px;
+    text-decoration: none;
+    color:rgb(228, 97, 185)
+}
+
+nav a:hover {
+    color: rgb(234, 174, 214);
+}
+ 
+
+.active{
+background: color #000; ;
+color: #fff;
+
+}
